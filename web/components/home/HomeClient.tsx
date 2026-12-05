@@ -277,7 +277,7 @@ export function HeroFormOneStep() {
 
 const REVEAL_EVENT = "hp:reveal-form";
 /** Opens the hero form from anywhere on the page (the final CTA, the sticky bar). */
-function revealHeroForm() {
+export function revealHeroForm() {
   window.dispatchEvent(new Event(REVEAL_EVENT));
 }
 const scrollBehavior = () => (window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth") as ScrollBehavior;

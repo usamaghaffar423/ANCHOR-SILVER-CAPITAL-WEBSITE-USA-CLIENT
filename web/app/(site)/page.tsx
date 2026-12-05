@@ -9,6 +9,7 @@ import { faqPageSchema } from "@/lib/faq-schema";
 import { COMPLIANCE, FAQ, FAQ_LIVE, FINAL_CTA, HERO, HOW, LOOK_INSIDE, PHONE, TRUST } from "@/lib/home-content";
 import { Landmark, FileText, ShieldCheck, Vault } from "lucide-react";
 import { pageMeta } from "@/lib/site";
+import { ScenarioCalculator } from "@/components/home/ScenarioCalculator";
 import "./home.css";
 
 export const metadata: Metadata = pageMeta({
@@ -155,6 +156,57 @@ export default function HomePage() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        {/* ---------------------------- scenario calculator ---------------------------- */}
+        <section className="hp-sec hp-light">
+          <div className="hp-wrap hp-narrow">
+            <ScenarioCalculator />
+          </div>
+        </section>
+
+        {/* --------------------------- costs, roles, risks --------------------------- */}
+        <section className="hp-sec hp-light">
+          <div className="hp-wrap hp-narrow">
+            <h2 className="hp-h2">Costs, roles, and risks</h2>
+            <p className="hp-calc-p">
+              Every quote shows three numbers in writing before you decide: the spot price, the
+              all-in price you pay, and the difference as a percentage (the premium). The dealer
+              premium is capped at 15% over spot, all in. IRA rollovers typically start at
+              $25,000; physical silver delivered to your door starts at $10,000.
+            </p>
+            <div className="hp-edu">
+              <div>
+                <h3>Costs</h3>
+                <p>
+                  Custodian (American Estate &amp; Trust): $50 account setup, then $200 per year
+                  for administration and IRS reporting. Storage and insurance (IDS of Delaware):
+                  $12 per month ($144 per year), usually based on the value of the metal. Dealer
+                  premium: quoted in writing before you commit, capped at 15% over spot.
+                </p>
+              </div>
+              <div>
+                <h3>Who does what</h3>
+                <p>
+                  Anchor Silver Capital (dealer) sources the metal and quotes the price in
+                  writing. American Estate &amp; Trust (custodian) holds the account, processes
+                  instructions, and files IRS reporting. IDS of Delaware (depository) receives,
+                  verifies, stores, and insures the metal. All three are independent companies;
+                  none is owned or controlled by another.
+                </p>
+              </div>
+              <div>
+                <h3>Risks</h3>
+                <p>
+                  Gold and silver prices move up and down, sometimes sharply, and metals pay no
+                  interest or dividends — you can lose value. Metal inside an IRA cannot be kept
+                  at home; it is held by the custodian at an approved depository. Tax treatment
+                  depends on your situation: confirm it with a qualified tax professional before
+                  moving retirement funds.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
