@@ -1368,6 +1368,9 @@ html[data-cookie-banner] .hp-sticky {
   display: grid;
   place-items: center;
   pointer-events: none;
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  border-radius: 6px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65);
 }
 /* the book is a cut-out (transparent background) so it floats on the flag; the shadow follows its outline */
 .hp-cover {
