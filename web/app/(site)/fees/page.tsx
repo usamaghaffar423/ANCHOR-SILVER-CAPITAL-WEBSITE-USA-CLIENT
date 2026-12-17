@@ -21,6 +21,7 @@ export function generateMetadata(): Metadata {
   });
 }
 
+export const dynamic = "force-dynamic";
 export default function FeesPage() {
   if (!feesReady()) notFound();
   return (
