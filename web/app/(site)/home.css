@@ -1104,7 +1104,7 @@ html[data-cookie-banner] .hp-sticky {
 }
 .hp-final-btn {
   max-width: 360px;
-  margin-inline: auto;
+  margin-inline: 0;
 }
 
 /* ---------------- homepage hero: flag background (scoped to .hp-hero-flag; /get-started keeps its own hero) ---------------- */
