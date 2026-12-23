@@ -9,7 +9,6 @@ import { faqPageSchema } from "@/lib/faq-schema";
 import { COMPLIANCE, FAQ, FAQ_LIVE, FINAL_CTA, HERO, HOW, LOOK_INSIDE, PHONE, TRUST } from "@/lib/home-content";
 import { Landmark, FileText, ShieldCheck, Vault } from "lucide-react";
 import { pageMeta } from "@/lib/site";
-import { ScenarioCalculator } from "@/components/home/ScenarioCalculator";
 import "./home.css";
 
 export const metadata: Metadata = pageMeta({
@@ -156,13 +155,6 @@ export default function HomePage() {
                 </li>
               ))}
             </ol>
-          </div>
-        </section>
-
-        {/* ---------------------------- scenario calculator ---------------------------- */}
-        <section className="hp-sec hp-light">
-          <div className="hp-wrap hp-narrow">
-            <ScenarioCalculator />
           </div>
         </section>
 
